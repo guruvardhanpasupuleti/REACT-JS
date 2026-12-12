@@ -1,0 +1,17 @@
+.card{
+  height: 200px;
+  width: 300px;
+  background-color: rgb(106, 175, 15);
+  color: blanchedalmond;
+  border-radius: 2%;
+  border: 2px solid black;
+}
+h1{
+  text-align: center;
+}
+.btns{
+  text-align: center;
+}
+.btns button{
+  color: rgb(61, 162, 14);
+}
